@@ -60,7 +60,8 @@ This project is being developed as an internship project focused on Edge AI and 
 
 The system consists of an ESP32-based edge controller, charging-state monitoring, Edge AI prediction, charging optimization logic, relay/throttle control, Wokwi simulation, and ThingsBoard Cloud telemetry.
 
-![System Architecture](esp32_blink/docs/system%20architecture.jpeg)
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/5d8f1400-ae09-4a7a-bc4d-178f80bef6fd" />
+
 
 - ## Testing and Validation
 
@@ -96,7 +97,8 @@ The charging optimizer includes:
 
 The ESP32-based system was tested using the Wokwi simulator.
 
-![Wokwi Simulation](esp32_blink/docs/wokwi_simulation.png)
+<img width="1916" height="1012" alt="image" src="https://github.com/user-attachments/assets/a88dc83e-4d9d-47b2-b21b-60692dbb0747" />
+
 
 ### Cloud Monitoring
 
